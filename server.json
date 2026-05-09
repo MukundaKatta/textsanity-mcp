@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MukundaKatta/textsanity",
+  "description": "Fast unicode/whitespace/encoding cleanup before LLM input.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/MukundaKatta/textsanity-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/MukundaKatta/textsanity-mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@mukundakatta/textsanity-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
